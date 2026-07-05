@@ -1,0 +1,30 @@
+Teilzyklus: vo: 1[ 11 22 22 33 33 11 ] 
+Teilzyklus: vo: 2[ 22 44 44 55 55 22 ] 
+Teilzyklus: vo: 3[ 44 66 66 11 11 44 ] 
+Finaleulertour:[ 11 22 44 66 66 11 11 44 44 55 55 22 22 33 33 11 ] 
+ 
+Teilzyklus: vo: 1[ 33 11 11 22 22 33 ] 
+Teilzyklus: vo: 2[ 11 44 44 55 55 11 ] 
+Teilzyklus: vo: 3[ 44 66 66 22 22 44 ] 
+Finaleulertour:[ 33 11 44 66 66 22 22 44 44 55 55 11 11 22 22 33 ] 
+ 
+Teilzyklus: vo: 1[ 33 11 11 22 22 33 ] 
+Teilzyklus: vo: 2[ 11 44 44 55 55 11 ] 
+Teilzyklus: vo: 3[ 44 66 66 22 22 44 ] 
+Finaleulertour:[ 33 11 44 66 66 22 22 44 44 55 55 11 11 22 22 33 ] 
+ 
+Teilzyklus: vo: 1[ 33 11 11 22 22 33 ] 
+Teilzyklus: vo: 2[ 11 44 44 55 55 11 ] 
+Teilzyklus: vo: 3[ 44 66 66 22 22 44 ] 
+Finaleulertour:[ 33 11 44 66 66 22 22 44 44 55 55 11 11 22 22 33 ] 
+ 
+Teilzyklus: vo: 1[ 33 11 11 22 22 33 ] 
+Teilzyklus: vo: 2[ 11 44 44 55 55 11 ] 
+Teilzyklus: vo: 3[ 44 66 66 22 22 44 ] 
+Finaleulertour:[ 33 11 44 66 66 22 22 44 44 55 55 11 11 22 22 33 ] 
+ 
+Teilzyklus: vo: 1[ 33 11 11 22 22 33 ] 
+Teilzyklus: vo: 2[ 11 44 44 55 55 11 ] 
+Teilzyklus: vo: 3[ 44 66 66 22 22 44 ] 
+Finaleulertour:[ 33 11 44 66 66 22 22 44 44 55 55 11 11 22 22 33 ] 
+ 
